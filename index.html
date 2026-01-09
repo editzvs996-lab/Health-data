@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Emergency BioData Record (Static)</title>
+    
+    <style>
+        /* CSS for a clean, professional medical data display */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 30px;
+            color: #343a40;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        h2 {
+            color: #495057;
+            border-bottom: 1px solid #dee2e6;
+            margin-top: 25px;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px 15px;
+            border-bottom: 1px solid #f8f9fa;
+        }
+        th {
+            background-color: #f1f3f5;
+            color: #495057;
+            font-weight: 600;
+        }
+        /* Specific coloring for critical information */
+        .critical-data {
+            color: #dc3545; /* Red for high-alert data (Allergies, DNR Yes) */
+            font-weight: bold;
+        }
+        .safe-data {
+            color: #28a745; /* Green for key non-alert status (DNR No) */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Emergency Patient BioData Record</h1>
+        
+        <h2>Patient Profile</h2>
+        <table>
+            <thead>
+                <tr><th>Category</th><th>Value</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Full Name</td><td>SARAH K. OLSEN</td></tr>
+                <tr><td>DOB</td><td>1978-05-22</td></tr>
+                <tr><td>MRN</td><td>P-987-034-D</td></tr>
+                <tr><td>Primary Condition</td><td>Type 2 Diabetes</td></tr>
+            </tbody>
+        </table>
+
+        <h2>Critical Information</h2>
+        <table>
+            <thead>
+                <tr><th>Category</th><th>Value</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Blood Type</td><td>AB-</td></tr>
+                <tr><td>Drug Allergies</td><td class="critical-data">Sulfonamides (Sulfa drugs), Penicillin</td></tr>
+                <tr><td>Environmental Allergies</td><td class="critical-data">Pollen, Cat Dander</td></tr>
+                <tr><td>DNR Status</td><td class="safe-data">No</td></tr>
+            </tbody>
+        </table>
+        
+        <h2>Vital Signs</h2>
+        <table>
+            <thead>
+                <tr><th>Category</th><th>Value</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Heart Rate (HR)</td><td>88 BPM</td></tr>
+                <tr><td>Blood Pressure (BP)</td><td>132/86 mmHg</td></tr>
+                <tr><td>Temperature</td><td>37.1 °C</td></tr>
+                <tr><td>Respiratory Rate</td><td>16 breaths/min</td></tr>
+                <tr><td>Oxygen Saturation</td><td>97% SpO2</td></tr>
+            </tbody>
+        </table>
+
+        <h2>Current Medications</h2>
+        <table>
+            <thead>
+                <tr><th>Medication</th><th>Dosage</th><th>Frequency</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Metformin</td><td>500mg</td><td>Daily</td></tr>
+                <tr><td>Lisinopril</td><td>10mg</td><td>Daily</td></tr>
+                <tr><td>Aspirin</td><td>81mg</td><td>Daily</td></tr>
+            </tbody>
+        </table>
+        
+        <h2>Key Lab Results</h2>
+        <table>
+            <thead>
+                <tr><th>Category</th><th>Value</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Blood Glucose (Fasting)</td><td>115 mg/dL</td></tr>
+                <tr><td>Last Checkup Date</td><td>2025-11-15</td></tr>
+            </tbody>
+        </table>
+
+    </div>
+</body>
+</html>
